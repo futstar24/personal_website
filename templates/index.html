@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jack Lamberg — computer science and mathematics student at Binghamton University researching machine learning, computer vision, and visual reasoning.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Jack Lamberg</title>
+  <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header>
+      <a class="wordmark" href="#about">Jack Lamberg</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#teaching">Teaching</a>
+        <a href="{{ url_for('static', filename='files/jack-lamberg-cv.pdf') }}">CV</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="about" class="intro">
+        <img class="headshot" src="{{ url_for('static', filename='images/jack-headshot.jpg') }}" alt="Jack Lamberg" width="210" height="280" fetchpriority="high">
+        <p class="eyebrow">Binghamton University</p>
+        <h1>Jack Lamberg</h1>
+        <p class="subtitle">Computer Science &amp; Mathematics</p>
+        <div class="bio">
+          <p>Hi! I’m Jack, an undergraduate at Binghamton University pursuing a B.S. in Computer Science and a B.A. in Mathematics, graduating in May 2027.</p>
+          <p>I’m interested in how machine learning models reason and make reliable decisions in unfamiliar environments. My research spans computer vision, vision-language models, and multimodal reasoning, alongside work in computational mathematics and graph theory.</p>
+          <p>I’ve worked on visual reasoning at the University of Central Florida’s Center for Research in Computer Vision through an NSF-funded REU, and on machine learning evaluation and algebraic topology at Binghamton.</p>
+          <p>I’m seeking PhD opportunities in machine learning and computer vision, with a focus on reliable reasoning and decision-making in unfamiliar visual environments.</p>
+        </div>
+        <div class="contact-links" aria-label="Contact and profiles">
+          <a href="mailto:jlamberg@binghamton.edu">Email</a>
+          <a href="https://github.com/futstar24">GitHub</a>
+          <a href="https://www.linkedin.com/in/jack-lamberg">LinkedIn</a>
+          <a href="{{ url_for('static', filename='files/jack-lamberg-cv.pdf') }}">Curriculum vitae <span class="file-type">PDF</span></a>
+        </div>
+      </section>
+
+      <section id="research">
+        <h2>Research</h2>
+        <p class="section-intro">Understanding the limits of learning systems—and building tools to study them.</p>
+        <article class="entry">
+          <div class="entry-heading"><h3>Visual reasoning in card games</h3><span class="date">May 2026–present</span></div>
+          <p class="affiliation">University of Central Florida · NSF REU<br>Advisors: Mubarak Shah and Niels Lobo</p>
+          <p>I designed Aurora’s Call, a novel card game for evaluating vision-language models in unfamiliar strategic environments. We benchmarked 12 models using 3,800 engine-verified questions and gameplay against deterministic opponents, and developed Targeted Action Critique (TACT) to improve tactical decision-making without additional model training.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-heading"><h3>Subspace arrangements &amp; graph structure</h3><span class="date">Feb. 2026–present</span></div>
+          <p class="affiliation">Binghamton University · Advisor: Lorenzo Ruffoni</p>
+          <p>I developed the Subspace Arrangement Betti Calculator (SAB-C) to compute primal and dual Betti numbers of graphical arrangements. This work combines computational experiments with proofs connecting the topology of arrangements to the structure of their underlying graphs.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-heading"><h3>Evaluating LLMs as grant reviewers</h3><span class="date">Oct. 2025–Sept. 2026</span></div>
+          <p class="affiliation">Binghamton University · Advisors: Hants Williams and Eric Lamberg</p>
+          <p>We compared three language models with human grant reviewers across prompting strategies. Few-shot prompting produced the closest scoring, but funding recommendations showed chance-level or worse agreement with human experts.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-heading"><h3>A more representative deepfake dataset</h3><span class="date">Dec. 2023–Mar. 2026</span></div>
+          <p class="affiliation">Binghamton University · Advisor: Umur Ciftci</p>
+          <p>I helped build a dataset of 10,000 authentic videos and 50,000 deepfake videos, implementing video and audio manipulation methods to address limitations in demographic diversity, dataset scale, and manipulation coverage.</p>
+        </article>
+      </section>
+
+      <section id="publications">
+        <h2>Publications &amp; manuscripts</h2>
+        <article class="publication">
+          <p class="status">Published · 2026</p>
+          <h3><a href="https://doi.org/10.3389/feduc.2026.1856134">Evaluating large language models as grant reviewers: a comparative study of prompt engineering strategies</a></h3>
+          <p>Hants Williams, <strong>Jack E. Lamberg</strong>, and Eric M. Lamberg</p>
+          <p class="venue">Frontiers in Education, 11:1856134</p>
+        </article>
+        <article class="publication">
+          <p class="status">Under review · 2026</p>
+          <h3>Cards on the Table: Benchmarking Visual Reasoning in Card Games</h3>
+          <p>S. Mollah, <strong>J. Lamberg</strong>, S. Samarasinghe, and M. Shah</p>
+          <p class="venue">Manuscript under review at CVPR 2027</p>
+        </article>
+        <article class="publication">
+          <p class="status">In preparation</p>
+          <h3>Explicit Computations of Subspace Arrangement Homology and Applications to Graphs</h3>
+          <p><strong>J. Lamberg</strong> and L. Ruffoni</p>
+          <p class="venue">Expected submission: spring 2027</p>
+        </article>
+      </section>
+
+      <section id="projects">
+        <h2>Selected projects</h2>
+        <div class="projects">
+          <article><h3>LoserzVille</h3><p>A platform for weight loss competitions, with leaderboards, messaging, and photo sharing. Built with collaborators using Flask, React, and Firebase.</p><p class="tools">Python · Flask · React · Firebase</p></article>
+          <article><h3>Printer Music</h3><p>A Python application and website that turn MIDI notes into character sequences an old printer can use to play music.</p><p class="tools">Python · MIDI</p></article>
+          <article><h3>Physsim</h3><p>An interactive physics game built in 24 hours to help students learn kinematics. Winner of Best Newbie Project at Binghamton’s 2024 hackathon.</p><p class="tools">C# · Unity</p></article>
+          <article><h3>Footble</h3><p>A soccer guessing game inspired by Wordle and FIFA. Reached more than 47,000 plays worldwide in under six months.</p><p class="tools">HTML · CSS · JavaScript</p></article>
+        </div>
+        <p class="more-link"><a href="https://github.com/futstar24">More on GitHub</a></p>
+      </section>
+
+      <section id="teaching">
+        <h2>Teaching &amp; mentorship</h2>
+        <p>I enjoy helping people build confidence in programming, mathematics, and research. My long-term goal is to become a research-focused professor.</p>
+        <ul class="teaching-list">
+          <li><div><strong>Peer mentor &amp; teaching assistant</strong><span>First-Year Research Immersion Program, Binghamton University</span></div><span class="date">2025</span></li>
+          <li><div><strong>Code coach</strong><span>The CoderSchool Commack · Programming instruction for ages 5–17</span></div><span class="date">2021–present</span></li>
+          <li><div><strong>Mathematics tutor</strong><span>New York State Regents and SAT preparation</span></div><span class="date">2024–present</span></li>
+        </ul>
+      </section>
+
+      <section id="beyond">
+        <h2>Beyond research</h2>
+        <p>At Binghamton, I’m president of the Spikeball Club and vice president of the Bowling Club. I helped grow the Spikeball Club from 10 to 300 members, and I enjoy bringing people together through sports and student projects.</p>
+      </section>
+    </main>
+    <footer><span>Jack Lamberg</span><span>Last updated December 2026 · <a href="#about">Back to top</a></span></footer>
+  </div>
+</body>
+</html>
